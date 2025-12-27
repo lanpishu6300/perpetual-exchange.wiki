@@ -1,10 +1,10 @@
-# 永续合约交易系统
+# 订单撮合系统
 
-欢迎来到永续合约交易系统文档中心！
+欢迎来到订单撮合系统文档中心！
 
 ## 系统概述
 
-这是一个高性能的永续合约交易系统，支持：
+这是一个高性能的订单撮合系统，支持：
 - 事件溯源架构
 - 确定性计算
 - 微服务架构
@@ -42,8 +42,8 @@
 
 ## 相关链接
 
-- [GitHub 仓库](https://github.com/lanpishu6300/perpetual-exchange)
-- [问题反馈](https://github.com/lanpishu6300/perpetual-exchange/issues)
+- [GitHub 仓库](https://github.com/lanpishu6300/matching-engine)
+- [问题反馈](https://github.com/lanpishu6300/matching-engine/issues)
 
 ---
 最后更新: $(date '+%Y-%m-%d')
